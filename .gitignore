@@ -1,0 +1,14 @@
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Local / secrets
+.env
+*.local
+
+# Temp OCR uploads (if any land in-repo)
+ocr_scan_*.png
